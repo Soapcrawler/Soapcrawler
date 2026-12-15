@@ -1,6 +1,6 @@
 <!-- Typing Header SVG -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Software+Engineer+%7C+Full-Stack+%26+Systems;MERN+Stack+%7C+C%2B%2B+%7C+Python+%7C+Linux;Building+Fast+Tools+%26+Clean+Interfaces" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Hello+.+.+.;6_(UwU)_7;7_(0w0)_6" alt="Typing SVG" />
 </p>
 
 <!-- Languages & Systems -->
